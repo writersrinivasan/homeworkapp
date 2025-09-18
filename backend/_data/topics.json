@@ -1,0 +1,67 @@
+[
+  {
+    "_id": "5d7a514b5d2c12c7449be001",
+    "name": "Relations and Functions",
+    "description": "Understanding types of relations, functions, and their properties."
+  },
+  {
+    "_id": "5d7a514b5d2c12c7449be002",
+    "name": "Inverse Trigonometric Functions",
+    "description": "Exploring the domain, range, and properties of inverse trigonometric functions."
+  },
+  {
+    "_id": "5d7a514b5d2c12c7449be003",
+    "name": "Matrices",
+    "description": "Learning about matrices, their types, operations, and determinants."
+  },
+  {
+    "_id": "5d7a514b5d2c12c7449be004",
+    "name": "Determinants",
+    "description": "Understanding determinants and their applications in solving linear equations."
+  },
+  {
+    "_id": "5d7a514b5d2c12c7449be005",
+    "name": "Continuity and Differentiability",
+    "description": "Studying the concepts of continuity, differentiability, and their relationship."
+  },
+  {
+    "_id": "5d7a514b5d2c12c7449be006",
+    "name": "Application of Derivatives",
+    "description": "Applying derivatives to find the rate of change, maxima, and minima."
+  },
+  {
+    "_id": "5d7a514b5d2c12c7449be007",
+    "name": "Integrals",
+    "description": "Mastering the techniques of integration and their applications."
+  },
+  {
+    "_id": "5d7a514b5d2c12c7449be008",
+    "name": "Application of Integrals",
+    "description": "Using integrals to find the area under curves."
+  },
+  {
+    "_id": "5d7a514b5d2c12c7449be009",
+    "name": "Differential Equations",
+    "description": "Solving various types of differential equations."
+  },
+  {
+    "_id": "5d7a514b5d2c12c7449be010",
+    "name": "Vector Algebra",
+    "description": "Understanding vectors, their properties, and operations."
+  },
+  {
+    "_id": "5d7a514b5d2c12c7449be011",
+    "name": "Three Dimensional Geometry",
+    "description": "Exploring lines and planes in three-dimensional space."
+  },
+  {
+    "_id": "5d7a514b5d2c12c7449be012",
+    "name": "Linear Programming",
+    "description": "Solving optimization problems using linear programming."
+  },
+  {
+    "_id": "5d7a514b5d2c12c7449be013",
+    "name": "Probability",
+    "description": "Understanding probability, conditional probability, and Bayes' theorem."
+  }
+]

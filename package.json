@@ -1,0 +1,17 @@
+{
+  "dependencies": {
+    "axios": "^1.11.0",
+    "puppeteer": "^24.22.0"
+  },
+  "name": "homeworkapp-k12",
+  "version": "1.0.0",
+  "description": "This document outlines the architecture of the Homework App, a mobile application built with the MERN stack (MongoDB, Express, React Native, Node.js).",
+  "main": "e2e-tests.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs"
+}
